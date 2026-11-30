@@ -1,1 +1,2 @@
 Olisi ideana tehdä loppytyö vihdoin valmiiksi kireällä aikataululla ja hoitaa vaihtoehto 1 eli VS Code -versio
+## Tavoitteena on päästä kurssista läpi sekä saada loppytytö hoidettua määräajassa onnistuneesti
