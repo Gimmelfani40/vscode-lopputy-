@@ -3,3 +3,5 @@ Olisi ideana tehdä loppytyö vihdoin valmiiksi kireällä aikataululla ja hoita
 Tavoitteena on päästä kurssista läpi sekä saada loppytytö hoidettua määräajassa onnistuneesti
 
 Opettele ja harjoittelen Gitin sekä GitHubin käyttöä VS Codessa
+
+## Työkalut
