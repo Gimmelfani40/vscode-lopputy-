@@ -11,3 +11,9 @@ VS Code, Github ja läppäri
 Tämän rivin teksti on muokattu suoraan Githubista käsin
 
 Lisätään pull request haaraan
+
+## Mitä tuli tehtyä
+tuli tehtyä pull requesteja, committeja, Githubin kautta muokkausta sekä harrojen tekemistä ja yhdistelyä
+
+## Opinko tästä mitään?
+Sanoisi osittain kyllä, tää on kumminkin vielä aika paljon hakusessa enkä ilman videoiden katsomista olisi yksi pitkälle päässyt.
