@@ -7,3 +7,5 @@ Opettele ja harjoittelen Gitin sekä GitHubin käyttöä VS Codessa
 
 ## Työkalut
 VS Code, Github ja läppäri
+
+Tämän rivin teksti on muokattu suoraan Githubista käsin
