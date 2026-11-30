@@ -1,2 +1,5 @@
 Olisi ideana tehdä loppytyö vihdoin valmiiksi kireällä aikataululla ja hoitaa vaihtoehto 1 eli VS Code -versio
-## Tavoitteena on päästä kurssista läpi sekä saada loppytytö hoidettua määräajassa onnistuneesti
+
+Tavoitteena on päästä kurssista läpi sekä saada loppytytö hoidettua määräajassa onnistuneesti
+
+Opettele ja harjoittelen Gitin sekä GitHubin käyttöä VS Codessa
