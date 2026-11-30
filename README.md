@@ -5,3 +5,4 @@ Tavoitteena on päästä kurssista läpi sekä saada loppytytö hoidettua määr
 Opettele ja harjoittelen Gitin sekä GitHubin käyttöä VS Codessa
 
 ## Työkalut
+VS Code, Github ja läppäri
