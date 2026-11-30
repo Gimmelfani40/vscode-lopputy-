@@ -1,0 +1,1 @@
+Olisi ideana tehdä loppytyö vihdoin valmiiksi kireällä aikataululla ja hoitaa vaihtoehto 1 eli VS Code -versio
